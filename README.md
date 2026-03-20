@@ -1,1 +1,1 @@
-Deployed on Github: https://imshreya2007.github.io/Bireena-Infotech/
+Deployed on Netlify: https://shreya-m-portfolio.netlify.app/
