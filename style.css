@@ -1333,4 +1333,38 @@ footer {
   .hero-cta{
     flex-direction: column;
   }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .edu-list {
+    align-items: center;
+    
+  }
+
+  .edu-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+    width: 80%;
+  }
+
+  .edu-card .reveal{
+    justify-content: center;
+    text-align: center;
+  }
+
+  .edu-icon.uni, .edu-icon.school{
+    align-self: center;
+  }
+
+  footer {
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+  }
 } 
